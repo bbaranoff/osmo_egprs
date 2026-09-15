@@ -1,4 +1,6 @@
-# osmo-nitb-for-calypso — Architecture Multi-PLMN SS7/IP
+# osmo_egprs moved to https://github.com/bbaranoff/osmo-operator
+
+https://github.com/bbaranoff/osmo-operator/releases/tag/v0.1-3
 
 Standalone mode (no interstp)
 ```bash
